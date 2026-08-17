@@ -76,9 +76,8 @@ File-Integrity-Monitor/
 Make sure Python is installed on your system.
 
 Check the Python version:
-
-```bash
 python --version
+
 2. Clone or download the project
 
 Open the project directory in a terminal.
