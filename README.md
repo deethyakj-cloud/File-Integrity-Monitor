@@ -100,10 +100,11 @@ Run the program using:
 python main.py
 
 The program displays:
-
+```bash
 ============================================================
              FILE INTEGRITY MONITOR
 ============================================================
+```
 
 
 1. Create baseline
@@ -256,10 +257,11 @@ New files
 Deleted files
 
 Example:
-
+```bash
 ============================================================
           FILE INTEGRITY SECURITY REPORT
 ============================================================
+```
 
 
 Scan time: 2026-08-17 ...
