@@ -242,6 +242,7 @@ Deleted files:
 Result:
 
 PASS ✅
+
 📄 Report Generation
 
 After every integrity scan, the program generates:
