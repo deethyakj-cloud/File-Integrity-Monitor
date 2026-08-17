@@ -54,7 +54,7 @@ File-Integrity-Monitor/
 ├── baseline.json
 ├── main.py
 ├── README.md
-└── requirements.txt
+└── requirements.txt ```
 ## 📄 File Description
 
 | File/Folder | Description |
